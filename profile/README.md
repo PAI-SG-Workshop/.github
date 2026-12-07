@@ -2,7 +2,6 @@
 
 **Executable Algorithms, Reproducible Experiments, and Engineering Implementations for AI, Robotics, and Physical AI**
 
-[English](#english) | [한국어](#한국어)
 
 ## English
 
@@ -52,55 +51,6 @@ The six Statera Working Groups have complementary responsibilities.
 
 [PAI-SG-Workshop](https://github.com/PAI-SG-Workshop) is the corresponding organization within the **Physical AI Spider Grid (PAI-SG)** network. Statera Workshop remains the management location for its original Statera software assets. Publicly approved materials may be mirrored under PAI-SG through a controlled, one-way publication process; private materials are not automatically replicated.
 
-## 한국어
-
-### Statera Workshop 소개
-
-Statera Workshop은 Statera 생태계에서 **소프트웨어 구현 및 실험 공학(Software Implementation and Experimental Engineering)**을 담당하는 Working Group입니다. 인공지능(Artificial Intelligence), 컴퓨터 비전(Computer Vision), 로보틱스(Robotics), 피지컬 AI(Physical AI)의 기술 지식을 실제 실행 가능한 알고리즘, 시험 가능한 소프트웨어 구성요소, 재현 가능한 실험 및 공학적 개발 절차로 전환합니다.
-
-Workshop의 핵심 질문은 **알고리즘을 어떻게 구현하고, 실행하고, 시험하고, 재현하는가**입니다. Statera Library에 정리된 기술 설명을 실제 코드와 실험으로 연결하며, 물리 시스템에 적용할 수 있는 구현의 기초를 제공합니다. 단, 공개된 실험 코드가 곧바로 제품 수준의 품질, 인증 또는 안전 필수 시스템에 대한 적용 적합성을 의미하지는 않습니다.
-
-새로운 기술 가설과 연구 질문을 다루는 Research, 공통 기술 규격을 정의하는 Standards와도 역할을 구분합니다. Workshop은 연구 결과나 표준을 구현할 수 있지만, 각 구현의 시험 근거와 적용 범위, 성숙도를 명확하게 기록해야 합니다.
-
-### 주요 역할과 관리 범위
-
-- 실행 가능한 참조 알고리즘, 실험 코드 및 재사용 가능한 소프트웨어 구성요소의 구현과 유지관리
-- 분류(Classification), 객체 감지(Object Detection), 분할(Segmentation), 다중 객체 추적(Multi-Object Tracking), 3차원 인식(3D Perception) 등 컴퓨터 비전 파이프라인 구현
-- 기계학습(Machine Learning), 딥러닝(Deep Learning), 로봇 인식(Robot Perception), 센서 처리 및 Physical AI 소프트웨어 실험
-- 재현성(Reproducibility)을 위한 실행 환경, 의존성, 데이터셋, 설정값, 실행 방법 및 알려진 제약사항 문서화
-- 기능 시험, 벤치마크, 회귀 시험 및 명확한 기준 모델(Baseline)과의 비교 절차 개발
-- 구현 상태, 실패 사례, 시험 증거 및 호환성 제약 기록과 미검증 성능 주장 방지
-- Library의 기술 문서, Research의 연구 결과, Standards의 기술 규격과 구현물 간의 연결
-- 공개 승인된 코드와 비공개 공학 자료, 인증 정보, 제한된 데이터셋 및 내부 핵심 구현 정보의 분리 관리
-
-### Repository와 재현 가능한 실험
-
-[Statera-Workshop GitHub Organization](https://github.com/Statera-Workshop)은 알고리즘 구현과 소프트웨어 실험을 위한 Repository를 관리합니다. 현재 공개 작업에는 여러 객체 감지 알고리즘 계열과 구현 변형이 포함됩니다. 다만 Repository 이름만으로 성능, 구현 완성도 또는 실제 배포 가능성이 보장되는 것은 아닙니다.
-
-개별 프로젝트를 사용할 때에는 해당 Repository의 README와 코드를 기준으로 지원 환경, 의존성 버전, 학습 및 추론 절차, 데이터셋 요구사항, 라이선스, 검증 상태를 확인해야 합니다. 가능한 경우 **기존 논문의 재현**, **알고리즘의 수정 구현**, **새로운 결과의 검증**을 구분하여 기록합니다.
-
-### Statera 지식 체계와의 관계
-
-**Library**는 알고리즘과 공학 개념을 설명하고, **Workshop**은 이를 구현하고 시험합니다. **Research**는 새로운 기술적 질문과 가설을 검증하고, **Standards**는 공통 스키마와 인터페이스 계약을 정의합니다. **Guild**는 기여자의 협업을 조직하며, **Foundation**은 전체 생태계의 미션과 운영 원칙을 제공합니다.
-
-### 6개 Working Group 소개 및 연결
-
-Statera의 6개 Working Group은 서로 보완적인 책임을 담당합니다.
-
-| Working Group | 주요 역할 | GitHub |
-| --- | --- | --- |
-| **Foundation** | 미션, 설립 원칙 및 거버넌스 | [Statera-Foundation](https://github.com/Statera-Foundation) |
-| **Library** | 체계적인 기술 지식, 원고 및 출판 | [Statera-Library](https://github.com/Statera-Library) |
-| **Workshop** (현재 조직) | 실행 가능한 구현, 재현 가능한 코드 및 알고리즘 시험 | [Statera-Workshop](https://github.com/Statera-Workshop) |
-| **Guild** | 기여자 협업, 역할 및 증거 기반 기여 기록 | [Statera-Guild](https://github.com/Statera-Guild) |
-| **Research** | 기술 가설, 실험 연구 및 검증 | [Statera-Research](https://github.com/Statera-Research) |
-| **Standards** | 공통 기술 규격, 스키마, 인터페이스 및 상호운용성 | [Statera-Standards](https://github.com/Statera-Standards) |
-
-### 연계 PAI-SG Organization
-
-[PAI-SG-Workshop](https://github.com/PAI-SG-Workshop)은 **Physical AI Spider Grid(PAI-SG)** 네트워크에서 대응하는 조직입니다. Statera Workshop은 기존 Statera 소프트웨어 자산의 원본 관리 위치를 유지합니다. 공개 승인된 자료는 통제된 단방향 게시 절차에 따라 PAI-SG에 복제할 수 있으며, 비공개 자료는 자동 복제하지 않습니다.
-
----
 
 ## Contact
 
@@ -113,3 +63,26 @@ Statera Working Group
 
 **Hills Robotics / Business Contact:**  
 [minsoo.go@hillslogis.com](mailto:minsoo.go@hillslogis.com)
+
+<!-- STATERA-PAISG-NAVIGATION:START -->
+## Ecosystem Directory
+
+Current organization: [Statera-Workshop](https://github.com/Statera-Workshop)
+
+| Working Group | STATERA GitHub | STATERA Portal | PAI-SG GitHub | PAI-SG Portal |
+| --- | --- | --- | --- | --- |
+| Foundation | [Statera-Foundation](https://github.com/Statera-Foundation) | [Portal](https://statera-foundation.github.io/) | [PAI-SG-Foundation](https://github.com/PAI-SG-Foundation) | [Portal](https://pai-sg-foundation.github.io/) |
+| Library | [Statera-Library](https://github.com/Statera-Library) | [Portal](https://statera-library.github.io/) | [PAI-SG-Library](https://github.com/PAI-SG-Library) | [Portal](https://pai-sg-library.github.io/) |
+| Workshop | [Statera-Workshop](https://github.com/Statera-Workshop) | [Portal](https://statera-workshop.github.io/) | [PAI-SG-Workshop](https://github.com/PAI-SG-Workshop) | [Portal](https://pai-sg-workshop.github.io/) |
+| Guild | [Statera-Guild](https://github.com/Statera-Guild) | [Portal](https://statera-guild.github.io/) | [PAI-SG-Guild](https://github.com/PAI-SG-Guild) | [Portal](https://pai-sg-guild.github.io/) |
+| Research | [Statera-Research](https://github.com/Statera-Research) | [Portal](https://statera-research.github.io/) | [PAI-SG-Research](https://github.com/PAI-SG-Research) | [Portal](https://pai-sg-research.github.io/) |
+| Standards | [Statera-Standards](https://github.com/Statera-Standards) | [Portal](https://statera-standards.github.io/) | [PAI-SG-Standards](https://github.com/PAI-SG-Standards) | [Portal](https://pai-sg-standards.github.io/) |
+
+### Publications and Professional Network
+
+- [DEV.to Master Index](https://dev.to/richard_minsoogo/pai-sg-library-master-index-2h88)
+- [DEV.to English Index](https://dev.to/richard_minsoogo/pai-sg-library-en-index-2p45)
+- [DEV.to Korean Index](https://dev.to/richard_minsoogo/pai-sg-library-kr-index-22bf)
+- [DEV.to Author Profile](https://dev.to/richard_minsoogo)
+- [Richard Minsoo Go — LinkedIn](https://www.linkedin.com/in/richard-minsoo-go-a014b3312/)
+<!-- STATERA-PAISG-NAVIGATION:END -->
